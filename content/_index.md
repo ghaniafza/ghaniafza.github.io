@@ -5,4 +5,4 @@ layout: "page"
 
 aka Nia, Computer science @ IPB
 
-Email: gheniafx [at] gmail [dot] com
+Email: ghaniafsafwa [at] gmail [dot] com
